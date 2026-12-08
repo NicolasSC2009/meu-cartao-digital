@@ -1,29 +1,100 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>_Sobre Mim_</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nicolas Bongiolo · Desenvolvedor Full Stack</title>
+  <meta name="description" content="Nicolas Bongiolo, desenvolvedor Full Stack em formação em Içara/SC. TypeScript, Node.js, React e PostgreSQL. Disponível a partir de janeiro de 2027.">
+  <meta property="og:title" content="Nicolas Bongiolo · Desenvolvedor Full Stack">
+  <meta property="og:description" content="TypeScript · Node.js · React · PostgreSQL. Vice-campeão do INOVA Júnior 2026.">
+  <meta property="og:image" content="https://nicolassc2009.github.io/meu-cartao-digital/img/foto.jpg">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="container">
-<header>
-<!-- Substitua o link abaixo pela sua foto do GitHub --> 
-<img src="img/fotominha.jpeg" alt="Foto de Perfil" class="profile-img">
-<h1>Nicola P. Bongiolo</h1>
-<p class="subtitle">Estudante de Tecnologia | Desenvolvedor em Formação</p>
-</header>
-<main class="links">
-<a href="https://www.linkedin.com/in/nicolas-pacheco-bongiolo-09b78b3b4/" class="link-card" onclick="mostrarMensagem('LinkedIn')">LinkedIn</a>
-<a href="https://github.com/NicolasSC2009" class="link-card" onclick="mostrarMensagem('GitHub')">Meu GitHub</a>
-<a href="https://www.instagram.com/nicolas_bongiolo_?igsh=Z3lwZzZrdXhhcTl0" class="link-card" onclick="mostrarMensagem('Instagram')">Instagram</a>
-<a href="mailto:nicolaspachecobongiolo@gmail.com" class="link-card">E-mail de Contato</a>
-</main>
-<footer>
-<p>Desenvolvido durante a aula do Prof. Jucemar</p>
-</footer>
-</div>
-<script src="script.js"></script>
+  <main class="pagina">
+
+    <header class="topo">
+      <img src="img/foto.jpg" alt="Foto de Nicolas Bongiolo" class="foto" width="160" height="160">
+      <div>
+        <p class="status"><span class="ponto"></span> Disponível a partir de janeiro de 2027</p>
+        <h1>Nicolas Bongiolo</h1>
+        <p class="cargo">Desenvolvedor Full Stack em formação</p>
+        <p class="local">Içara, SC · Técnico em Informática (CEDUP Abílio Paulo) · Engenharia de Software na UniSATC a partir de 2027</p>
+        <nav class="botoes">
+          <a class="botao principal" href="https://www.linkedin.com/in/nicolas-pacheco-bongiolo-09b78b3b4/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="botao" href="https://github.com/NicolasSC2009" target="_blank" rel="noopener">GitHub</a>
+          <a class="botao" href="mailto:nicolas.bongiolo@gmail.com">E-mail</a>
+        </nav>
+      </div>
+    </header>
+
+    <section>
+      <h2>Sobre mim</h2>
+      <p>
+        Gosto de construir sistemas completos: do banco de dados e da API até a tela do usuário.
+        Trabalho com TypeScript, Node.js, React e PostgreSQL, e escrevo testes antes de dar uma tarefa como pronta.
+        No Rota SC e em boa parte do Brakion.AI, desenvolvi com o <strong>Claude Code</strong>: descrevo cada tarefa por escrito,
+        reviso o código gerado e valido com testes.
+      </p>
+    </section>
+
+    <section>
+      <h2>Projetos</h2>
+      <div class="projetos">
+
+        <article class="projeto">
+          <h3>DangerMap</h3>
+          <p class="tipo">TCC · 2026</p>
+          <p>Mapa colaborativo de riscos urbanos, com versões web, Android e Windows. Fiquei com o back-end: API REST com cerca de 60 rotas, banco geográfico e integração com o Google Gemini, que sugere a categoria pela foto.</p>
+          <ul class="tags"><li>Node.js</li><li>TypeScript</li><li>PostgreSQL + PostGIS</li><li>Prisma</li><li>React</li><li>Vitest</li></ul>
+          <a href="https://github.com/NicolasSC2009/DangerMap" target="_blank" rel="noopener">Ver código →</a>
+        </article>
+
+        <article class="projeto destaque">
+          <h3>Rota SC <span class="selo">🥈 INOVA Júnior 2026</span></h3>
+          <p class="tipo">Vice-campeão · 2026</p>
+          <p>Jogo educativo sobre a cultura de Santa Catarina, feito para tablets em sala de aula: mapa ilustrado, diário de descobertas e minijogos.</p>
+          <ul class="tags"><li>React</li><li>Phaser</li><li>Three.js</li><li>Node.js</li><li>Express</li></ul>
+          <a href="https://github.com/NicolasSC2009/rota-sc" target="_blank" rel="noopener">Ver código →</a>
+        </article>
+
+        <article class="projeto">
+          <h3>Brakion.AI</h3>
+          <p class="tipo">Projeto pessoal · 2026</p>
+          <p>Assistente de IA para Windows, com conversa por voz, memória e modo de programação. Mais de 700 testes automatizados.</p>
+          <ul class="tags"><li>Python</li><li>FastAPI</li><li>Electron</li><li>React</li><li>LLMs</li></ul>
+          <a href="https://github.com/NicolasSC2009/brakion-ai" target="_blank" rel="noopener">Ver código →</a>
+        </article>
+
+        <article class="projeto">
+          <h3>FlyFoodz</h3>
+          <p class="tipo">Projeto escolar · 2025</p>
+          <p>Sistema de pedidos para restaurantes, com perfis de cliente, restaurante, entregador e administrador.</p>
+          <ul class="tags"><li>PHP</li><li>MySQL</li><li>Bootstrap</li></ul>
+          <a href="https://github.com/NicolasSC2009/FlyFoodz" target="_blank" rel="noopener">Ver código →</a>
+        </article>
+
+      </div>
+    </section>
+
+    <section>
+      <h2>Tecnologias</h2>
+      <ul class="tags grandes">
+        <li>TypeScript</li><li>JavaScript</li><li>Node.js</li><li>Express</li><li>React</li><li>PostgreSQL</li>
+        <li>Prisma</li><li>MySQL</li><li>Docker</li><li>Python</li><li>FastAPI</li><li>Kotlin</li>
+        <li>Electron</li><li>Vitest</li><li>Git</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 Nicolas Pacheco Bongiolo · feito à mão, com café ☕</p>
+    <svg class="nuvem" viewBox="0 0 100 64" aria-hidden="true">
+      <path d="M2 44 C12 46 18 40 21 33 C19 21 32 14 41 20 C42 8 60 2 69 11 C81 6 97 16 93 31 C101 39 95 55 83 53 C79 61 63 63 57 55 C51 63 35 61 33 51 C23 55 11 52 2 44 Z"/>
+      <path d="M51 18 C47 27 58 32 62 25 C64 19 57 17 55 22"/><path d="M77 32 C72 41 84 45 87 38 C88 33 83 32 82 36"/><path d="M44 52 C40 44 50 40 53 46 C54 50 50 51 49 48"/>
+    </svg>
+  </footer>
 </body>
 </html>
